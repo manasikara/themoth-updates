@@ -3,13 +3,13 @@
   "releases": {
     "win32": {
       "version": "1.0.4",
-      "build": 9,
-      "notes": "TheMoth now checks for Windows updates in the background. Open your Gumroad Library from the notice or dismiss it and keep working."
+      "build": 10,
+      "notes": "Run TheMoth without a DAW using the new standalone app. It shares activation with VST3. Live Preview now refreshes the cursor and hit flashes together. Compatible DAWs show a darker plug-in title bar. Find the version and build in the bottom-left corner."
     },
     "darwin": {
       "version": "1.0.4",
-      "build": 9,
-      "notes": "The macOS Gumroad edition now supports license key activation and checks for updates in the background. You can dismiss the notice or open your Gumroad Library."
+      "build": 10,
+      "notes": "Fine-tune Glitch repeats without moving the original hits. After Clear, Shift-click Load to open the first WAV in the lane's last folder. Switching between the app and plug-in no longer prompts you to enter your key again. Find the version and build in the bottom-left corner."
     }
   }
 }
