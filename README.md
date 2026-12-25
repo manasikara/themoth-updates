@@ -1,11 +1,7 @@
 # TheMoth Gumroad update manifest
 
-`releases.json` is public metadata for the Windows VST3 update notice. It contains no installers, license keys, customer data, or download URLs. The plugin opens the buyer's Gumroad Library through its own fixed link.
+`releases.json` contains public metadata for the Windows (`win32`) and macOS (`darwin`) Gumroad editions. No installers, credentials, customer data or download URLs belong here. The app provides its own link to the Gumroad Library. App Store updates remain separate.
 
-`releases.win32` stays `null` until a newer Windows installer is available to buyers. After uploading and saving that installer on Gumroad, verify buyer access, then set this entry to a stable version and nonnegative build number, for example:
+Update only the platform confirmed available to buyers on Gumroad. Use a stable three-part version, an increasing integer build and concise customer-facing notes. A null entry means no release is announced. Keep the whole JSON below 4096 bytes.
 
-```json
-{ "version": "1.0.5", "build": 10 }
-```
-
-The plugin shows a notice when the manifest version is newer than the installed version, or when the versions match and the manifest build is higher. Update this entry only for the Windows Gumroad channel. Local builds and Mac/App Store releases do not advance it.
+The app compares version first and build second. A matching installation stays silent. The installed build's What's new card uses local text independent of these online notes. Local builds alone never advance this manifest.

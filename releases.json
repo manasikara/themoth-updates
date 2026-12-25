@@ -1,6 +1,15 @@
 {
   "schemaVersion": 1,
   "releases": {
-    "win32": null
+    "win32": {
+      "version": "1.0.4",
+      "build": 9,
+      "notes": "TheMoth now checks for Windows updates in the background. Open your Gumroad Library from the notice or dismiss it and keep working."
+    },
+    "darwin": {
+      "version": "1.0.4",
+      "build": 9,
+      "notes": "The macOS Gumroad edition now supports license key activation and checks for updates in the background. You can dismiss the notice or open your Gumroad Library."
+    }
   }
 }
